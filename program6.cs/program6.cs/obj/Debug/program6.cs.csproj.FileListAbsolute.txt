@@ -1,0 +1,7 @@
+D:\C#\program6.cs\program6.cs\bin\Debug\program6.cs.exe.config
+D:\C#\program6.cs\program6.cs\bin\Debug\program6.cs.exe
+D:\C#\program6.cs\program6.cs\bin\Debug\program6.cs.pdb
+D:\C#\program6.cs\program6.cs\obj\Debug\program6.cs.csproj.AssemblyReference.cache
+D:\C#\program6.cs\program6.cs\obj\Debug\program6.cs.csproj.CoreCompileInputs.cache
+D:\C#\program6.cs\program6.cs\obj\Debug\program6.cs.exe
+D:\C#\program6.cs\program6.cs\obj\Debug\program6.cs.pdb

@@ -1,0 +1,7 @@
+D:\C#\demo.cs\demo.cs\obj\Debug\net8.0-windows\demo.cs.Form1.resources
+D:\C#\demo.cs\demo.cs\obj\Debug\net8.0-windows\demo.cs.csproj.GenerateResource.cache
+D:\C#\demo.cs\demo.cs\obj\Debug\net8.0-windows\demo.cs.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\demo.cs\demo.cs\obj\Debug\net8.0-windows\demo.cs.AssemblyInfoInputs.cache
+D:\C#\demo.cs\demo.cs\obj\Debug\net8.0-windows\demo.cs.AssemblyInfo.cs
+D:\C#\demo.cs\demo.cs\obj\Debug\net8.0-windows\demo.cs.csproj.CoreCompileInputs.cache
+D:\C#\demo.cs\demo.cs\obj\Debug\net8.0-windows\MainForm.resources

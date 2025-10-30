@@ -1,0 +1,8 @@
+D:\C#\numeric.cs\numeric.cs\bin\Debug\numeric.cs.exe.config
+D:\C#\numeric.cs\numeric.cs\bin\Debug\numeric.cs.exe
+D:\C#\numeric.cs\numeric.cs\bin\Debug\numeric.cs.pdb
+D:\C#\numeric.cs\numeric.cs\obj\Debug\numeric.cs.csproj.AssemblyReference.cache
+D:\C#\numeric.cs\numeric.cs\obj\Debug\numeric.cs.csproj.CoreCompileInputs.cache
+D:\C#\numeric.cs\numeric.cs\obj\Debug\numeric.cs.exe
+D:\C#\numeric.cs\numeric.cs\obj\Debug\numeric.cs.pdb
+D:\C#\numeric.cs\numeric.cs\obj\Debug\numeric.cs.exe.config

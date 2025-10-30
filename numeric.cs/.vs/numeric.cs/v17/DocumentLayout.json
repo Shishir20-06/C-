@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\numeric.cs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D94AE013-A613-45B1-8790-E5ED4934EC37}|numeric.cs\\numeric.cs.csproj|d:\\c#\\numeric.cs\\numeric.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D94AE013-A613-45B1-8790-E5ED4934EC37}|numeric.cs\\numeric.cs.csproj|solutionrelative:numeric.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 305,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\numeric.cs\\numeric.cs\\Program.cs",
+              "RelativeDocumentMoniker": "numeric.cs\\Program.cs",
+              "ToolTip": "D:\\C#\\numeric.cs\\numeric.cs\\Program.cs",
+              "RelativeToolTip": "numeric.cs\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:12:39.644Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+D:\C#\readfile.cs\readfile.cs\obj\Debug\readfile.cs.csproj.AssemblyReference.cache
+D:\C#\readfile.cs\readfile.cs\obj\Debug\readfile.cs.csproj.CoreCompileInputs.cache

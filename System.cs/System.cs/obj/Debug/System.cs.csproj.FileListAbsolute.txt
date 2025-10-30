@@ -1,0 +1,8 @@
+D:\C#\System.cs\System.cs\bin\Debug\System.cs.exe.config
+D:\C#\System.cs\System.cs\bin\Debug\System.cs.exe
+D:\C#\System.cs\System.cs\bin\Debug\System.cs.pdb
+D:\C#\System.cs\System.cs\obj\Debug\System.cs.csproj.AssemblyReference.cache
+D:\C#\System.cs\System.cs\obj\Debug\System.cs.csproj.CoreCompileInputs.cache
+D:\C#\System.cs\System.cs\obj\Debug\System.cs.exe
+D:\C#\System.cs\System.cs\obj\Debug\System.cs.pdb
+D:\C#\System.cs\System.cs\obj\Debug\System.cs.exe.config

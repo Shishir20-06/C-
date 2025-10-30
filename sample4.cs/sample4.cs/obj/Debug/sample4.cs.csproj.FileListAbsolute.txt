@@ -1,0 +1,7 @@
+D:\C#\sample4.cs\sample4.cs\bin\Debug\sample4.cs.exe.config
+D:\C#\sample4.cs\sample4.cs\bin\Debug\sample4.cs.exe
+D:\C#\sample4.cs\sample4.cs\bin\Debug\sample4.cs.pdb
+D:\C#\sample4.cs\sample4.cs\obj\Debug\sample4.cs.csproj.AssemblyReference.cache
+D:\C#\sample4.cs\sample4.cs\obj\Debug\sample4.cs.csproj.CoreCompileInputs.cache
+D:\C#\sample4.cs\sample4.cs\obj\Debug\sample4.cs.exe
+D:\C#\sample4.cs\sample4.cs\obj\Debug\sample4.cs.pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\EventHandler\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2AD953B-D693-4DAA-8197-0E83F1F21C73}|EventHandler\\EventHandler.csproj|d:\\c#\\eventhandler\\eventhandler\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2AD953B-D693-4DAA-8197-0E83F1F21C73}|EventHandler\\EventHandler.csproj|solutionrelative:eventhandler\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\EventHandler\\EventHandler\\Program.cs",
+              "RelativeDocumentMoniker": "EventHandler\\Program.cs",
+              "ToolTip": "D:\\C#\\EventHandler\\EventHandler\\Program.cs",
+              "RelativeToolTip": "EventHandler\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T14:01:02.156Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
